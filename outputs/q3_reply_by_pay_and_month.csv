@@ -1,0 +1,7 @@
+month,pay,applications,replied,no_reply,no_reply_share_pct,median_days_if_replied,mean_days_if_replied,p25_days_if_replied,p75_days_if_replied,min_days_if_replied,max_days_if_replied
+2026-07,paid,261,231,30,11.49,3,3.19,2.0,4.0,1,14
+2026-07,unpaid,137,100,37,27.01,7.0,7.69,5.0,10.0,1,30
+2026-08,paid,215,182,33,15.35,3.0,3.32,2.0,5.0,1,12
+2026-08,unpaid,167,110,57,34.13,6.0,7.59,4.0,9.0,1,32
+2026-09,paid,258,225,33,12.79,3,3.17,2.0,4.0,1,12
+2026-09,unpaid,162,118,44,27.16,7.0,7.6,4.0,10.0,1,20

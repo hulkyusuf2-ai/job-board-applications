@@ -1,0 +1,7 @@
+source,applications,hires,shortlisted,hires_per_100,shortlist_rate_pct,hires_per_100_ci_low,hires_per_100_ci_high
+referral,121,13,24,10.74,19.83,6.39,17.52
+email,160,13,37,8.12,23.12,4.81,13.4
+search,439,25,100,5.69,22.78,3.89,8.27
+college,208,7,50,3.37,24.04,1.64,6.78
+social,257,6,55,2.33,21.4,1.07,5.0
+unknown,15,0,3,0.0,20.0,0.0,20.39
